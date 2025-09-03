@@ -1,3 +1,21 @@
+# ORB-SLAM3 (Ubuntu 24.04 Compatibility)
+
+This branch contains modifications to [UZ-SLAMLab/ORB_SLAM3](https://github.com/UZ-SLAMLab/ORB_SLAM3)  
+to make it compile and run correctly on **Ubuntu 24.04 (Noble)**.
+
+## Changes in this branch
+- Updated `CMakeLists.txt` to enforce **C++17**.
+- Fixed compatibility issues with **OpenCV 4.8+** (Ubuntu 24.04 default).
+- Adjusted build to work with the updated **Sophus** library in Noble.
+- Minor tweaks for dependencies and system paths.
+
+## Build instructions
+```bash
+git clone https://github.com/JuanesCeron/ORB_SLAM3.git -b ubuntu24.04
+cd ORB_SLAM3
+chmod +x build.sh
+./build.sh
+
 # ORB-SLAM3
 
 ### V1.0, December 22th, 2021
