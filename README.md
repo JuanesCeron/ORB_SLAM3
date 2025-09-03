@@ -15,6 +15,7 @@ git clone https://github.com/JuanesCeron/ORB_SLAM3.git -b ubuntu24.04
 cd ORB_SLAM3
 chmod +x build.sh
 ./build.sh
+```
 
 # ORB-SLAM3
 
